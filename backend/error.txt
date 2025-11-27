@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+================================================================================
+FULL ERROR TRACEBACK:
+================================================================================
+================================================================================
+  File "C:\Users\User\Test AI\backend\test_import.py", line 4, in <module>
+    import engine
+  File "C:\Users\User\Test AI\backend\engine.py", line 13, in <module>
+    client = openai.OpenAI(
+  File "C:\Users\User\AppData\Local\Programs\Python\Python39\lib\site-packages\openai\_client.py", line 123, in __init__
+    super().__init__(
+  File "C:\Users\User\AppData\Local\Programs\Python\Python39\lib\site-packages\openai\_base_client.py", line 856, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+  File "C:\Users\User\AppData\Local\Programs\Python\Python39\lib\site-packages\openai\_base_client.py", line 754, in __init__
+    super().__init__(**kwargs)
+TypeError: __init__() got an unexpected keyword argument 'proxies'

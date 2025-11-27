@@ -1,0 +1,56 @@
+.toc-container {
+    padding: 16px;
+    background: var(--bg-secondary);
+    border-left: 1px solid var(--border-color);
+    height: 100%;
+    overflow-y: auto;
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.toc-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.toc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.toc-item {
+    font-size: 13px;
+    color: var(--text-primary);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.toc-item:hover {
+    background: var(--bg-tertiary);
+    color: var(--accent-primary);
+}
+
+.toc-item.level-1 {
+    font-weight: 600;
+}
+
+.toc-item.level-2 {
+    padding-left: 16px;
+    color: var(--text-secondary);
+}
+
+.toc-item.level-3 {
+    padding-left: 24px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
